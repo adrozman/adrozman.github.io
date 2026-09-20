@@ -22,7 +22,7 @@ Open this Jupyter notebook in Colab to follow along and modify, or save for futu
 *For a refresher on the fundamentals of signals and Fast Fourier Transforms, refer to the first article: [FFT Signal Analysis using Python](https://adrozman.github.io/blog/fft-fundamentals-python/). 
 This article will assume understanding of the topics presented there.*
 
-
+---
 
 ```python
 # We will use standard numpy and matplotlib, as well as welch from the scipy.signal library.

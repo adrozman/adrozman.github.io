@@ -15,6 +15,7 @@ I will walk through the fundamentals of signal frequency analysis, explaining th
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab" width="200">
 </a>
 
+---
 
 ```python
 # We will need numpy, scipy, and matplotlib libraries.
