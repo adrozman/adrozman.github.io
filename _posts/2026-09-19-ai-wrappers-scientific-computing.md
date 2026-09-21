@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Equipping AI Agents with Custom Tools for Scientific Computing"
-date: 2026-09-20
+date: 2026-09-19
 description: "Enhancing The Utility of AI Agents for Scientific Computing with wrappers for interactive Python and MATLAB scripts."
 author: Adam Rozman
 permalink: /blog/ai-wrappers-scientific-computing/
